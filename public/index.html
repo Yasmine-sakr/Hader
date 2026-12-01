@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>حاضر — منصة الفعاليات</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand">
+        <img src="/assets/favicon.svg" alt="شعار حاضر" class="brand-icon" />
+        <div class="brand-text">
+          <span class="brand-name">حاضر</span>
+          <span class="brand-tagline">منصة الفعاليات والورش والمحاضرات</span>
+        </div>
+      </a>
+      <nav class="header-nav" aria-label="التنقل الرئيسي">
+        <a href="/admin-login.html" class="btn btn-outline-primary btn-sm">بوابة المنظّم</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+        <span class="hero-badge">فعاليات قادمة ومقاعد متاحة</span>
+        <h1>اكتشف الفعاليات التقنية والمعرفية وسجّل حضورك بسهولة</h1>
+        <p>
+          تصفح الورش والمحاضرات واللقاءات المجتمعية القادمة، واحجز مقعدك أونلاين واحصل على كود التسجيل الفوري.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <main class="main-content">
+    <div class="container">
+      <div class="section-header">
+        <div>
+          <h2 class="section-title">الفعاليات القادمة</h2>
+          <p class="section-subtitle">تُعرض الفعاليات المتاحة التي لم يمضِ تاريخها بعد</p>
+        </div>
+      </div>
+
+      <div id="events-loading" class="state-box" aria-live="polite">
+        <div class="spinner" aria-hidden="true"></div>
+        <p>جاري تحميل الفعاليات القادمة...</p>
+      </div>
+
+      <div id="events-error" class="state-box hidden" role="alert">
+        <h3>تعذر تحميل الفعاليات</h3>
+        <p id="events-error-message">حدث خطأ أثناء الاتصال بالخادم.</p>
+        <button id="retry-events-btn" type="button" class="btn btn-primary">إعادة المحاولة</button>
+      </div>
+
+      <div id="events-empty" class="state-box hidden">
+        <h3>لا توجد فعاليات قادمة حاليًا</h3>
+        <p>سيتم نشر الفعاليات الجديدة قريبًا، تفضل بالعودة لاحقًا.</p>
+      </div>
+
+      <div id="events-container" class="events-grid hidden"></div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>منصة حاضر (Hader) لإدارة الفعاليات &copy; 2026</span>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+</body>
+</html>

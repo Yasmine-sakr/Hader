@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>تأكيد التسجيل — حاضر</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand">
+        <img src="/assets/favicon.svg" alt="شعار حاضر" class="brand-icon" />
+        <div class="brand-text">
+          <span class="brand-name">حاضر</span>
+          <span class="brand-tagline">منصة الفعاليات والورش والمحاضرات</span>
+        </div>
+      </a>
+      <nav class="header-nav" aria-label="التنقل الرئيسي">
+        <a href="/" class="btn btn-secondary btn-sm">الرئيسية</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="main-content">
+    <div class="container">
+      <div class="confirmation-wrapper">
+        <div id="confirmation-empty" class="state-box hidden">
+          <h3>لا توجد بيانات تسجيل لعرضها</h3>
+          <p>يمكنك استعراض الفعاليات القادمة والتسجيل في الفعالية المناسبة لك.</p>
+          <a href="/" class="btn btn-primary">تصفح الفعاليات</a>
+        </div>
+
+        <section id="confirmation-card" class="card confirmation-card hidden" aria-live="polite">
+          <div class="confirmation-icon" aria-hidden="true">
+            <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5">
+              <path d="M20 6L9 17l-5-5" stroke-linecap="round" stroke-linejoin="round" />
+            </svg>
+          </div>
+          <h1 class="detail-title">تم تسجيلك في الفعالية بنجاح!</h1>
+          <p class="section-subtitle">احتفظ بكود التسجيل التالي لإبرازه عند الحضور</p>
+
+          <div class="code-box">
+            <span class="code-label">كود التسجيل الخاص بك</span>
+            <strong id="confirm-code" class="code-value"></strong>
+            <button id="copy-code-btn" type="button" class="btn btn-outline-primary btn-sm" style="margin-top: 0.75rem;">
+              نسخ الكود
+            </button>
+            <div id="copy-feedback" class="section-subtitle hidden" style="margin-top: 0.4rem; color: var(--success);">
+              تم نسخ الكود بنجاح
+            </div>
+          </div>
+
+          <div class="summary-list">
+            <div class="summary-row">
+              <span class="summary-key">الفعالية</span>
+              <span id="confirm-event-title" class="summary-val"></span>
+            </div>
+            <div class="summary-row">
+              <span class="summary-key">التاريخ والوقت</span>
+              <span id="confirm-event-date" class="summary-val"></span>
+            </div>
+            <div class="summary-row">
+              <span class="summary-key">المكان</span>
+              <span id="confirm-event-location" class="summary-val"></span>
+            </div>
+            <div class="summary-row">
+              <span class="summary-key">اسم المسجّل</span>
+              <span id="confirm-name" class="summary-val"></span>
+            </div>
+            <div class="summary-row">
+              <span class="summary-key">البريد الإلكتروني</span>
+              <span id="confirm-email" class="summary-val ltr-cell"></span>
+            </div>
+            <div class="summary-row">
+              <span class="summary-key">رقم الموبايل</span>
+              <span id="confirm-phone" class="summary-val ltr-cell"></span>
+            </div>
+          </div>
+
+          <div class="confirmation-actions">
+            <a href="/" class="btn btn-primary">العودة للفعاليات القادمة</a>
+            <a id="confirm-event-link" href="/" class="btn btn-secondary">تفاصيل الفعالية</a>
+          </div>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>منصة حاضر (Hader) لإدارة الفعاليات &copy; 2026</span>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/registration.js"></script>
+</body>
+</html>

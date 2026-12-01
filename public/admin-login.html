@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>دخول المنظّم — حاضر</title>
+  <link rel="icon" type="image/svg+xml" href="/assets/favicon.svg" />
+  <link rel="stylesheet" href="/css/style.css" />
+  <link rel="stylesheet" href="/css/admin.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="/" class="brand">
+        <img src="/assets/favicon.svg" alt="شعار حاضر" class="brand-icon" />
+        <div class="brand-text">
+          <span class="brand-name">حاضر</span>
+          <span class="brand-tagline">لوحة إدارة الفعاليات</span>
+        </div>
+      </a>
+      <nav class="header-nav" aria-label="التنقل الرئيسي">
+        <a href="/" class="btn btn-secondary btn-sm">العودة للموقع</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="auth-wrapper">
+    <section class="card auth-card" aria-labelledby="login-heading">
+      <div class="auth-header">
+        <img src="/assets/favicon.svg" alt="" class="brand-icon" />
+        <h1 id="login-heading">تسجيل دخول المنظّم</h1>
+        <p>أدخل كلمة مرور الإدارة للوصول إلى لوحة التحكم</p>
+      </div>
+
+      <div id="login-alert" class="alert alert-error hidden" role="alert"></div>
+
+      <form id="admin-login-form" novalidate>
+        <div class="form-group">
+          <label for="admin-password" class="form-label">كلمة المرور</label>
+          <div class="password-field">
+            <input
+              type="password"
+              id="admin-password"
+              name="password"
+              class="form-control"
+              placeholder="أدخل كلمة مرور الأدمن"
+              autocomplete="current-password"
+              required
+            />
+            <button type="button" id="toggle-password-btn" class="password-toggle">عرض</button>
+          </div>
+        </div>
+
+        <button type="submit" id="login-submit-btn" class="btn btn-primary btn-block">
+          تسجيل الدخول
+        </button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <span>منصة حاضر (Hader) لإدارة الفعاليات &copy; 2026</span>
+    </div>
+  </footer>
+
+  <script src="/js/main.js"></script>
+  <script src="/js/admin-login.js"></script>
+</body>
+</html>
